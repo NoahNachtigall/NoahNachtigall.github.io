@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101211">
+  <meta name="description" content="Noah — developer from Germany exploring machine learning, algorithms, and hardware automation.">
+  <link rel="canonical" href="https://noahnachtigall.github.io/">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101211'/%3E%3Cpath d='m32 8 20 12v24L32 56 12 44V20L32 8Z' fill='none' stroke='%23b6f36a' stroke-width='2.5' stroke-linejoin='round'/%3E%3Cpath d='m12 20 20 12 20-12M32 32v24M22 14l20 12' fill='none' stroke='%23b6f36a' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Noah — Developer">
+  <meta property="og:description" content="Machine learning, algorithms, and hardware automation by Noah, a developer from Germany.">
+  <meta property="og:url" content="https://noahnachtigall.github.io/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Noah — Developer">
+  <meta name="twitter:description" content="Machine learning, algorithms, and hardware automation by Noah, a developer from Germany.">
+  <title>Noah — Developer</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <div class="brand-lockup">
+        <a class="wordmark" href="#home" aria-label="Noah home">Noah<span>.</span></a>
+        <a class="network-icon" href="https://blackbox.rocks" target="_blank" rel="noopener noreferrer" aria-label="Visit blackbox.rocks">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.8 8 4.6v9.2l-8 4.6-8-4.6V7.4l8-4.6Z"/><path d="m4.2 7.5 7.8 4.4 7.8-4.4M12 11.9v9.1M8 5.1l8 4.5"/></svg>
+        </a>
+      </div>
+      <div class="nav-links">
+        <a href="#projects">Projects</a>
+        <a href="#demos">Demos</a>
+        <a href="#about">About</a>
+        <a href="#contact">Work with me</a>
+      </div>
+      <button class="command-shortcut" id="command-open" type="button" aria-label="Open command menu with Control K or Command K" aria-haspopup="dialog"><kbd>Ctrl K</kbd></button>
+      <label class="theme-control">
+        <span class="sr-only">Choose a color theme</span>
+        <select id="theme-select" aria-label="Choose a color theme">
+          <option value="dark">Dark</option>
+          <option value="light">Light</option>
+          <option value="matrix">Matrix</option>
+        </select>
+      </label>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <canvas class="neural-canvas" id="neural-canvas" aria-hidden="true"></canvas>
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> INDEPENDENT DEVELOPER · GERMANY</p>
+        <h1>Hi, I’m <span>Noah.</span></h1>
+        <p class="hero-subtitle">15 y/o Developer from Germany <span aria-hidden="true">·</span> ML, Algorithms &amp; Hardware Automation</p>
+        <a class="network-badge" href="https://blackbox.rocks" target="_blank" rel="noopener noreferrer">Part of the blackbox.rocks network <span aria-hidden="true">↗</span></a>
+        <p class="hero-description">I build practical AI and automated systems — from algorithms that solve problems to small devices that make the real world a little smarter.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore projects <span aria-hidden="true">↘</span></a>
+          <a class="button button-secondary" href="#demos">Try live demos</a>
+          <a class="text-link" href="https://github.com/NoahNachtigall" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <aside class="hero-aside">
+        <div class="terminal-card">
+          <div class="terminal-topbar">
+            <span class="terminal-lights" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span>noah@blackbox: ~</span>
+            <span class="terminal-live">LIVE</span>
+          </div>
+          <div class="terminal-screen">
+            <p class="terminal-line"><span>noah@blackbox:~$</span> <code id="terminal-command">whoami</code></p>
+            <pre id="terminal-output">Noah — developer from Germany.
+Building practical software at 15.</pre>
+            <span id="terminal-announcement" class="sr-only" aria-live="polite"></span>
+          </div>
+          <div class="terminal-commands" role="group" aria-label="Terminal commands">
+            <button type="button" data-terminal-command="whoami" aria-pressed="true">whoami</button>
+            <button type="button" data-terminal-command="stack" aria-pressed="false">stack --list</button>
+            <button type="button" data-terminal-command="focus" aria-pressed="false">current --focus</button>
+          </div>
+        </div>
+        <span class="terminal-caption">A little curiosity, running locally<span class="accent">_</span></span>
+      </aside>
+      <a class="scroll-cue" href="#projects"><span></span> Scroll to explore</a>
+    </section>
+
+    <section class="workflow-strip container" aria-labelledby="workflow-title">
+      <div class="workflow-heading">
+        <p class="eyebrow">MY APPROACH</p>
+        <h2 id="workflow-title">How I solve problems<span class="accent">.</span></h2>
+      </div>
+      <article class="workflow-card">
+        <span class="workflow-number">01</span>
+        <h3>Spot Friction</h3>
+        <p>Find the repetitive or frustrating bit — spam to clean up, or plants that need watering.</p>
+      </article>
+      <article class="workflow-card">
+        <span class="workflow-number">02</span>
+        <h3>Design the Algorithm</h3>
+        <p>Choose the right approach: Minimax, an ML classifier, or a practical heuristic.</p>
+      </article>
+      <article class="workflow-card">
+        <span class="workflow-number">03</span>
+        <h3>Ship &amp; Automate</h3>
+        <p>Build with Python or C++, connect devices over WiFi, then iterate on real feedback.</p>
+      </article>
+    </section>
+
+    <section class="github-stats container" aria-label="GitHub statistics">
+      <div class="stats-intro"><span class="eyebrow">OPEN SOURCE</span><span id="github-state">Curated fallback stats</span></div>
+      <div class="stat-block"><span>Public repositories</span><strong id="repo-count">6</strong></div>
+      <div class="stat-block"><span>Latest push</span><strong id="latest-push">—</strong></div>
+      <a class="stats-link" href="https://github.com/NoahNachtigall" target="_blank" rel="noopener noreferrer">Explore GitHub <span aria-hidden="true">↗</span></a>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">SELECTED WORK</p>
+          <h2>Things I’ve built<span class="accent">.</span></h2>
+        </div>
+        <a class="text-link section-link" href="https://github.com/NoahNachtigall" target="_blank" rel="noopener noreferrer">All repositories <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="project-filters" role="group" aria-label="Filter projects">
+        <button class="filter-pill is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter-pill" type="button" data-filter="python" aria-pressed="false">Python</button>
+        <button class="filter-pill" type="button" data-filter="cpp" aria-pressed="false">C++</button>
+        <button class="filter-pill" type="button" data-filter="ml" aria-pressed="false">ML &amp; AI</button>
+        <button class="filter-pill" type="button" data-filter="algorithms" aria-pressed="false">Algorithms</button>
+      </div>
+      <div class="project-grid">
+        <article class="project-card" data-categories="cpp">
+          <div class="project-top"><span class="project-number">01</span><a class="card-arrow" href="https://github.com/NoahNachtigall/Garden-house-water-system" target="_blank" rel="noopener noreferrer" aria-label="View Garden-house-water-system on GitHub">↗</a></div>
+          <h3>Garden-house-water-system</h3>
+          <p>Automated mini-greenhouse sensors monitor humidity and soil moisture, water plants, and stream telemetry over WiFi.</p>
+          <div class="card-bottom"><span class="language"><i class="language-dot cpp"></i>C++</span><span class="project-type">HARDWARE</span></div>
+          <button class="architecture-button" type="button" data-project="garden">Architecture <span aria-hidden="true">↗</span></button>
+        </article>
+        <article class="project-card" data-categories="python ml">
+          <div class="project-top"><span class="project-number">02</span><a class="card-arrow" href="https://github.com/NoahNachtigall/spam-email-detection" target="_blank" rel="noopener noreferrer" aria-label="View spam-email-detection on GitHub">↗</a></div>
+          <h3>spam-email-detection</h3>
+          <p>A custom machine-learning spam filter designed to automatically clean up unwanted Gmail messages.</p>
+          <div class="card-bottom"><span class="language"><i class="language-dot python"></i>Python</span><span class="project-type">MACHINE LEARNING</span></div>
+          <button class="architecture-button" type="button" data-project="spam">Architecture <span aria-hidden="true">↗</span></button>
+        </article>
+        <article class="project-card" data-categories="python ml">
+          <div class="project-top"><span class="project-number">03</span><a class="card-arrow" href="https://github.com/NoahNachtigall/0-9-digit-prediction" target="_blank" rel="noopener noreferrer" aria-label="View 0-9-digit-prediction on GitHub">↗</a></div>
+          <h3>0-9-digit-prediction</h3>
+          <p>An interactive Pygame drawing canvas that recognizes handwritten digits in real time.</p>
+          <div class="card-bottom"><span class="language"><i class="language-dot python"></i>Python</span><span class="project-type">COMPUTER VISION</span></div>
+          <button class="architecture-button" type="button" data-project="digits">Architecture <span aria-hidden="true">↗</span></button>
+        </article>
+        <article class="project-card" data-categories="python algorithms">
+          <div class="project-top"><span class="project-number">04</span><a class="card-arrow" href="https://github.com/NoahNachtigall/chess-minimax_tool" target="_blank" rel="noopener noreferrer" aria-label="View chess-minimax_tool on GitHub">↗</a></div>
+          <h3>chess-minimax_tool</h3>
+          <p>A terminal-based chess engine calculating strong moves with the Minimax algorithm.</p>
+          <div class="card-bottom"><span class="language"><i class="language-dot python"></i>Python</span><span class="project-type">ALGORITHMS</span></div>
+          <button class="architecture-button" type="button" data-project="chess">Architecture <span aria-hidden="true">↗</span></button>
+        </article>
+        <article class="project-card" data-categories="python ml algorithms">
+          <div class="project-top"><span class="project-number">05</span><a class="card-arrow" href="https://github.com/NoahNachtigall/AI-Algorithms" target="_blank" rel="noopener noreferrer" aria-label="View AI-Algorithms on GitHub">↗</a></div>
+          <h3>AI-Algorithms</h3>
+          <p>A collection of experimental intelligent algorithms and problem-solving scripts.</p>
+          <div class="card-bottom"><span class="language"><i class="language-dot python"></i>Python</span><span class="project-type">EXPERIMENTS</span></div>
+          <button class="architecture-button" type="button" data-project="ai">Architecture <span aria-hidden="true">↗</span></button>
+        </article>
+        <article class="project-card" data-categories="python algorithms">
+          <div class="project-top"><span class="project-number">06</span><a class="card-arrow" href="https://github.com/NoahNachtigall/Sorting-Algorithms" target="_blank" rel="noopener noreferrer" aria-label="View Sorting-Algorithms on GitHub">↗</a></div>
+          <h3>Sorting-Algorithms</h3>
+          <p>Core implementations exploring sorting efficiency and algorithmic fundamentals.</p>
+          <div class="card-bottom"><span class="language"><i class="language-dot python"></i>Python</span><span class="project-type">ALGORITHMS</span></div>
+          <button class="architecture-button" type="button" data-project="sorting">Architecture <span aria-hidden="true">↗</span></button>
+        </article>
+      </div>
+    </section>
+
+    <section class="section demos-section" id="demos">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">PLAYGROUND</p>
+            <h2>Algorithms in action<span class="accent">.</span></h2>
+          </div>
+          <p class="heading-note">Small interactive experiments. Go ahead, try them.</p>
+        </div>
+        <div class="demo-grid">
+          <article class="demo-card">
+            <div class="demo-heading">
+              <div><p class="eyebrow">MINIMAX · TIC-TAC-TOE</p><h3>Can you beat the algorithm?</h3></div>
+              <span class="demo-index">01 / 06</span>
+            </div>
+            <p class="demo-description">You’re <strong>X</strong>. The computer is <strong>O</strong> — and it never misses a move.</p>
+            <div class="game-area">
+              <div class="game-board" id="game-board" aria-label="Tic-tac-toe board"></div>
+            </div>
+            <div class="demo-controls">
+              <p class="game-status" id="game-status" aria-live="polite">Your turn — choose a square.</p>
+              <button class="button button-small button-secondary" id="reset-game" type="button">Reset game</button>
+            </div>
+          </article>
+          <article class="demo-card">
+            <div class="demo-heading">
+              <div><p class="eyebrow">SORTING LAB · VISUALIZER</p><h3>Watch order emerge.</h3></div>
+              <span class="demo-index">02 / 06</span>
+            </div>
+            <p class="demo-description">Each pair lights up as it’s compared. The bars settle into order, one swap at a time.</p>
+            <div class="sort-chart" id="sort-chart" role="img" aria-label="Unsorted array visualized as bars"></div>
+            <div class="sort-legend"><span><i class="legend-dot"></i> Comparing</span><span id="sort-readout" aria-live="polite">28 values · ready</span></div>
+            <div class="sort-controls">
+              <label>Algorithm
+                <select id="sort-algorithm">
+                  <option value="bubble">Bubble Sort</option>
+                  <option value="selection">Selection Sort</option>
+                  <option value="insertion">Insertion Sort</option>
+                  <option value="quick">Quick Sort</option>
+                </select>
+              </label>
+              <label>Speed <output id="sort-speed-label" for="sort-speed">75%</output>
+                <input id="sort-speed" type="range" min="10" max="100" value="75">
+              </label>
+            </div>
+            <div class="demo-controls">
+              <p class="game-status" id="sort-info">Bubble Sort <span class="muted-status">· O(n²)</span></p>
+              <div class="sort-buttons">
+                <button class="button button-small button-secondary" id="shuffle-sort" type="button">Shuffle</button>
+                <button class="button button-small button-primary" id="start-sort" type="button">Sort array <span aria-hidden="true">→</span></button>
+              </div>
+            </div>
+            <p class="comparison-count" id="sort-comparison-count" aria-live="polite">0 comparisons</p>
+          </article>
+          <article class="demo-card">
+            <div class="demo-heading">
+              <div><p class="eyebrow">CANVAS · FEATURE MATCHING</p><h3>Digit drawing pad.</h3></div>
+              <span class="demo-index">03 / 06</span>
+            </div>
+            <p class="demo-description">Draw a digit from 0 to 9. A lightweight pixel-zone matcher makes a local estimate.</p>
+            <div class="digit-canvas-frame">
+              <canvas id="digit-canvas" width="320" height="240" aria-label="Drawing canvas for a digit" aria-describedby="canvas-help"></canvas>
+              <span class="canvas-hint" id="canvas-help">Draw here with mouse or touch</span>
+            </div>
+            <div class="demo-controls">
+              <p class="digit-result" id="digit-result" aria-live="polite">Draw a digit, then predict.</p>
+              <div class="sort-buttons">
+                <button class="button button-small button-secondary" id="clear-canvas" type="button">Clear</button>
+                <button class="button button-small button-primary" id="predict-digit" type="button">Predict digit</button>
+              </div>
+            </div>
+            <p class="demo-footnote">Heuristic feature match — not a trained ML model.</p>
+          </article>
+          <article class="demo-card">
+            <div class="demo-heading">
+              <div><p class="eyebrow">IOT · GREENHOUSE SENSORS</p><h3>Greenhouse telemetry.</h3></div>
+              <span class="demo-index">04 / 06</span>
+            </div>
+            <p class="demo-description">A simulated sensor feed with an adjustable soil-moisture watering threshold.</p>
+            <div class="sensor-grid" aria-label="Live simulated greenhouse readings">
+              <div class="sensor-tile"><span class="sensor-label">Temperature</span><strong id="temperature-reading">--°C</strong><div class="sensor-track"><span id="temperature-bar"></span></div></div>
+              <div class="sensor-tile"><span class="sensor-label">Humidity</span><strong id="humidity-reading">--%</strong><div class="sensor-track"><span id="humidity-bar"></span></div></div>
+              <div class="sensor-tile"><span class="sensor-label">Soil moisture</span><strong id="soil-reading">--%</strong><div class="sensor-track"><span id="soil-bar"></span></div></div>
+            </div>
+            <div class="threshold-control">
+              <label for="water-threshold">Auto-water threshold <output id="threshold-reading" for="water-threshold">35%</output></label>
+              <input id="water-threshold" type="range" min="20" max="65" step="5" value="35">
+            </div>
+            <div class="pump-status" id="pump-status" aria-live="polite"><span class="pump-indicator"></span><span id="pump-reading">Pump idle</span><span class="sensor-live">LIVE SIMULATION</span></div>
+          </article>
+          <article class="demo-card">
+            <div class="demo-heading">
+              <div><p class="eyebrow">TEXT · SPAM CLASSIFIER</p><h3>Inbox signal check.</h3></div>
+              <span class="demo-index">05 / 06</span>
+            </div>
+            <p class="demo-description">A tiny keyword-weight model highlights suspicious terms and estimates a spam score.</p>
+            <div class="sample-buttons" role="group" aria-label="Email examples">
+              <button class="filter-pill" type="button" data-spam-sample="spam">Free iPhone offer</button>
+              <button class="filter-pill" type="button" data-spam-sample="normal">Meeting notes</button>
+            </div>
+            <label class="spam-input-label" for="spam-email-input">Email text</label>
+            <textarea class="spam-input" id="spam-email-input" rows="4" placeholder="Paste or type a sample email…"></textarea>
+            <div class="spam-result">
+              <div class="spam-score-row"><span>Spam likelihood</span><strong id="spam-score">—</strong></div>
+              <div class="spam-meter"><span id="spam-meter-fill"></span></div>
+              <p class="spam-classification" id="spam-classification" aria-live="polite">Enter text to classify.</p>
+              <div class="spam-triggers"><span class="sensor-label">Highlighted trigger tokens</span><div id="spam-highlights"><span class="empty-token">None yet</span></div></div>
+            </div>
+            <p class="demo-footnote">Illustrative keyword model — no message is sent or stored.</p>
+          </article>
+          <article class="demo-card">
+            <div class="demo-heading">
+              <div><p class="eyebrow">GRAPH SEARCH · A* / DIJKSTRA</p><h3>Find a way through.</h3></div>
+              <span class="demo-index">06 / 06</span>
+            </div>
+            <p class="demo-description">Click or drag across cells to draw walls, then watch the shortest route unfold.</p>
+            <div class="path-tools">
+              <label>Algorithm
+                <select id="path-algorithm">
+                  <option value="astar">A*</option>
+                  <option value="dijkstra">Dijkstra</option>
+                </select>
+              </label>
+              <span class="path-legend"><i class="path-key start"></i> Start <i class="path-key wall"></i> Wall <i class="path-key goal"></i> Goal</span>
+            </div>
+            <div class="path-grid" id="path-grid" role="group" aria-label="Pathfinding grid. Draw walls by clicking or dragging over cells."></div>
+            <div class="demo-controls">
+              <p class="game-status" id="path-status" aria-live="polite">Ready to search.</p>
+              <div class="sort-buttons">
+                <button class="button button-small button-secondary" id="clear-path" type="button">Clear walls</button>
+                <button class="button button-small button-primary" id="run-path" type="button">Find path <span aria-hidden="true">→</span></button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container focus-section" id="about">
+      <div class="focus-intro">
+        <p class="eyebrow">WHAT I WORK WITH</p>
+        <h2>Curiosity, then code<span class="accent">.</span></h2>
+        <p>My favorite projects sit at the intersection of software and the physical world — always learning by building.</p>
+      </div>
+      <div class="skill-grid" aria-label="Skills">
+        <span class="skill-badge"><span>Py</span> Python</span>
+        <span class="skill-badge"><span>C+</span> C++</span>
+        <span class="skill-badge"><span>◉</span> Machine Learning</span>
+        <span class="skill-badge"><span>⌘</span> Algorithms</span>
+        <span class="skill-badge"><span>⌁</span> IoT / Microcontrollers</span>
+        <span class="skill-badge"><span>⑂</span> Git</span>
+      </div>
+    </section>
+
+    <section class="roadmap-strip container" aria-label="Currently exploring roadmap">
+      <span class="roadmap-label">CURRENTLY EXPLORING</span>
+      <div class="roadmap-step"><span>01</span><strong>C++ &amp; IoT Sensors</strong></div>
+      <span class="roadmap-arrow" aria-hidden="true">→</span>
+      <div class="roadmap-step"><span>02</span><strong>Classical Algorithms &amp; Minimax</strong></div>
+      <span class="roadmap-arrow" aria-hidden="true">→</span>
+      <div class="roadmap-step"><span>03</span><strong>Machine Learning</strong></div>
+      <span class="roadmap-arrow" aria-hidden="true">→</span>
+      <div class="roadmap-step roadmap-next"><span>04</span><strong>Next: Neural Nets &amp; Quantum Basics</strong></div>
+    </section>
+
+    <section class="section inquiry-section" id="contact">
+      <div class="container inquiry-layout">
+        <div class="focus-intro">
+          <p class="eyebrow">LET’S BUILD SOMETHING</p>
+          <h2>Work with me<span class="accent">.</span></h2>
+          <p>Have an idea for a custom automation script, an ML prototype, or a software tool? Tell me a little about it.</p>
+          <div class="contact-actions">
+            <a class="button button-secondary email-button" href="mailto:noah@blackbox.rocks?subject=Project%20Inquiry">Open in Email Client <span aria-hidden="true">↗</span></a>
+            <button class="button button-secondary copy-email-button" type="button" data-copy-email>Copy Email</button>
+          </div>
+        </div>
+        <form class="inquiry-form" id="inquiry-form" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="06bf2d48-6257-4193-a61e-3b83b592b891">
+          <input type="hidden" name="subject" value="New portfolio project inquiry">
+          <label>Name<input name="name" autocomplete="name" required></label>
+          <label>Email<input name="email" type="email" autocomplete="email" required></label>
+          <label>Project type
+            <select name="project_type" required>
+              <option value="" selected disabled>Select a project type</option>
+              <option>Automation script</option>
+              <option>Machine learning prototype</option>
+              <option>Software tool</option>
+              <option>Other</option>
+            </select>
+          </label>
+          <label>Description<textarea name="message" rows="4" maxlength="1200" required></textarea></label>
+          <div class="form-actions">
+            <button class="button button-primary" type="submit">Send inquiry <span aria-hidden="true">→</span></button>
+            <p class="form-status" id="form-status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="project-dialog" id="project-dialog" aria-labelledby="architecture-title" aria-describedby="architecture-summary">
+    <form method="dialog"><button class="dialog-close" aria-label="Close architecture details">×</button></form>
+    <p class="eyebrow">UNDER THE HOOD</p>
+    <h2 id="architecture-title">Project architecture</h2>
+    <p id="architecture-summary" class="dialog-summary"></p>
+    <ol class="architecture-flow" id="architecture-flow"></ol>
+    <h3>Key takeaways</h3>
+    <ul class="architecture-takeaways" id="architecture-takeaways"></ul>
+  </dialog>
+
+  <dialog class="command-dialog" id="command-dialog" aria-labelledby="command-title">
+    <div class="command-dialog-head">
+      <h2 id="command-title">Quick jump</h2>
+      <button class="command-close" id="command-close" type="button" aria-label="Close command menu"><kbd>Esc</kbd></button>
+    </div>
+    <label class="sr-only" for="command-search">Search pages, themes, or actions</label>
+    <input class="command-search" id="command-search" type="search" placeholder="Search pages, themes, or actions…" autocomplete="off">
+    <ul class="command-list" id="command-list">
+      <li><button type="button" data-command="section" data-target="#home"><span>Home</span><kbd>Section</kbd></button></li>
+      <li><button type="button" data-command="section" data-target="#projects"><span>Projects</span><kbd>Section</kbd></button></li>
+      <li><button type="button" data-command="section" data-target="#demos"><span>Live demos</span><kbd>Section</kbd></button></li>
+      <li><button type="button" data-command="section" data-target="#about"><span>About</span><kbd>Section</kbd></button></li>
+      <li><button type="button" data-command="section" data-target="#contact"><span>Work with me</span><kbd>Section</kbd></button></li>
+      <li><button type="button" data-command="theme" data-theme="dark"><span>Switch to Dark theme</span><kbd>Theme</kbd></button></li>
+      <li><button type="button" data-command="theme" data-theme="light"><span>Switch to Light theme</span><kbd>Theme</kbd></button></li>
+      <li><button type="button" data-command="theme" data-theme="matrix"><span>Switch to Matrix theme</span><kbd>Theme</kbd></button></li>
+      <li><button type="button" data-command="copy-email"><span>Copy Noah’s email</span><kbd>Action</kbd></button></li>
+    </ul>
+    <p class="command-empty" id="command-empty" hidden>No matching commands.</p>
+    <p class="command-hint"><kbd>↑</kbd><kbd>↓</kbd> to navigate <span>·</span> <kbd>Enter</kbd> to select</p>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="brand-lockup">
+        <a class="wordmark" href="#home" aria-label="Back to top">Noah<span>.</span></a>
+        <a class="network-icon" href="https://blackbox.rocks" target="_blank" rel="noopener noreferrer" aria-label="Visit blackbox.rocks">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.8 8 4.6v9.2l-8 4.6-8-4.6V7.4l8-4.6Z"/><path d="m4.2 7.5 7.8 4.4 7.8-4.4M12 11.9v9.1M8 5.1l8 4.5"/></svg>
+        </a>
+      </div>
+      <p>Built with curiosity in Germany<span class="accent">.</span></p>
+      <div class="footer-links">
+        <a href="mailto:noah@blackbox.rocks" data-copy-email>noah@blackbox.rocks</a>
+        <a href="mailto:noah.nachtigall@gmail.com">noah.nachtigall@gmail.com</a>
+        <a href="https://github.com/NoahNachtigall" target="_blank" rel="noopener noreferrer">https://github.com/NoahNachtigall</a>
+      </div>
+    </div>
+    <div class="container footer-bottom" id="impressum">
+      <span>© <span id="current-year"></span> Noah</span>
+      <details class="legal-notice">
+        <summary>Legal Notice</summary>
+        <div class="legal-content">
+          <p>[Full Name]<br>[Street, Number]<br>[Postal Code, City]</p>
+          <p>Email: <a href="mailto:noah@blackbox.rocks" data-copy-email>noah@blackbox.rocks</a><br>Guardian / Representative: [Guardian / Representative]</p>
+        </div>
+      </details>
+    </div>
+  </footer>
+  <div class="site-toast" id="site-toast" role="status" aria-live="polite"></div>
+</body>
+</html>
