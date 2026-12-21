@@ -775,6 +775,12 @@ const architectureData = {
     summary: "A collection of sorting strategies makes comparisons and trade-offs visible.",
     flow: ["Unordered values", "Compare items", "Move elements", "Verify ordering"],
     takeaways: ["Implement core algorithms with clear invariants.", "Measure comparisons and swaps, not just elapsed time.", "Use complexity to explain how work grows with input size."]
+  },
+  neatFlappy: {
+    title: "neat-flappy-bird",
+    summary: "NEAT evolves a neural controller to keep a bird alive and clear pipes.",
+    flow: ["Bird and next-pipe state", "Three distance inputs", "Feed-forward network", "Jump or wait", "Fitness and pipe clears"],
+    takeaways: ["Evolve connection weights and network topology.", "Reward survival time and passing pipes.", "Track fitness and species across generations."]
   }
 };
 const architectureDialog = document.querySelector("#project-dialog");
